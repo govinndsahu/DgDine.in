@@ -21,7 +21,7 @@ That single decision shapes most of the rest of the system:
 - Plan limits (orders/month, menu items) are enforced locally, with no shared rate-limiter to design around
 - When a restaurant upgrades their plan, the control plane pushes the new limits straight to that restaurant's function — signed with HMAC so the receiving function can trust it — rather than the restaurant backend having to check in
 
-Read the full breakdown in [ARCHITECTURE.md](./ARCHITECTURE.md).
+Read the full breakdown in [ARCHITECTURE.md](./dgdine-docs/ARCHITECTURE.md).
 
 ## Highlights
 
@@ -37,9 +37,9 @@ Read the full breakdown in [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 | Doc | What's in it |
 |---|---|
-| [ARCHITECTURE.md](./ARCHITECTURE.md) | System diagrams — onboarding, ordering, printing, and billing flows; the control-plane/data-plane split; security notes |
-| [FEATURES.md](./FEATURES.md) | Feature-by-feature deep dive: menu & ordering, order management, printing, staff accounts, geofencing, billing |
-| [DEPLOYMENT.md](./DEPLOYMENT.md) | How a restaurant's backend actually gets deployed — CloudFormation, S3-sourced Lambda code, environment parameterization, idempotent deploy handling |
+| [ARCHITECTURE.md](./dgdine-docs/ARCHITECTURE.md) | System diagrams — onboarding, ordering, printing, and billing flows; the control-plane/data-plane split; security notes |
+| [FEATURES.md](./dgdine-docs/FEATURES.md) | Feature-by-feature deep dive: menu & ordering, order management, printing, staff accounts, geofencing, billing |
+| [DEPLOYMENT.md](./dgdine-docs/DEPLOYMENT.md) | How a restaurant's backend actually gets deployed — CloudFormation, S3-sourced Lambda code, environment parameterization, idempotent deploy handling |
 
 ## Tech Stack
 
